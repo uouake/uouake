@@ -29,6 +29,13 @@ AWS Developer Associate certification platform with gamified learning experience
 - **Highlights:** 86% test coverage, CI/CD pipeline, production deployment on Render
 - **Live Demo:** [dva-trainer-web.onrender.com](https://dva-trainer-web.onrender.com)
 
+### [MaStation](https://github.com/uouake/mastation)
+Gas station management backend with hexagonal architecture (Clean Architecture).
+- **Stack:** Kotlin, Spring Boot 3, Java 17, PostgreSQL, Liquibase
+- **Architecture:** Hexagonal (Domain + Ports + Adapters), clean separation of concerns
+- **Features:** Fuel inventory management, sales tracking, price governance, operators & employees management
+- **Highlights:** Production-ready backend, database migrations, H2/PostgreSQL compatibility
+
 ---
 
 ## 📈 GitHub Stats
