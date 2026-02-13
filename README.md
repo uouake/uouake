@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Uriel Ouake
+# 👋 Hello, I'm Uriel
 
 **Software Engineer | Cloud Native Applications**
 
